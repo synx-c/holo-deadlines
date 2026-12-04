@@ -37,16 +37,16 @@
       "title": "「ストリートファイター6×ホロライブ」第3弾 ステッカープレゼントキャンペーン"
     },
     {
-      "id": "hololive-records-musicstage-goods-20261207",
-      "title": "hololive RECORDS MUSIC STAGE 2027 グッズ（先行発送商品）",
       "audience": [
         "全体"
       ],
-      "kind": "GOODS",
-      "start": "2026-11-17T20:00:00+09:00",
       "deadline": "2026-12-07T18:00:00+09:00",
       "generalSaleTicket": false,
-      "sourceUrl": "https://hololive-records.com/musicstage2027/"
+      "id": "hololive-records-musicstage-goods-20261207",
+      "kind": "GOODS",
+      "sourceUrl": "https://hololive-records.com/musicstage2027/",
+      "start": "2026-11-17T20:00:00+09:00",
+      "title": "hololive RECORDS MUSIC STAGE 2027 グッズ（先行発送商品）"
     },
     {
       "audience": [
@@ -121,30 +121,30 @@
       "title": "ホロライブ 日常ささやき『密室』11月カレンダーブロマイド"
     },
     {
-      "id": "xmonogatari-2nd-lottery-20261216",
-      "title": "〈物語〉シリーズ × 秘密結社holoX『X物語 -バツモノガタリ-』展 チケット二次抽選",
       "audience": [
         "いろは",
         "こより"
       ],
-      "kind": "TICKET",
-      "start": "2026-12-11T19:00:00+09:00",
       "deadline": "2026-12-16T23:59:00+09:00",
       "generalSaleTicket": false,
-      "sourceUrl": "https://www.holoxmonogatari.com/"
+      "id": "xmonogatari-2nd-lottery-20261216",
+      "kind": "TICKET",
+      "sourceUrl": "https://www.holoxmonogatari.com/",
+      "start": "2026-12-11T19:00:00+09:00",
+      "title": "〈物語〉シリーズ × 秘密結社holoX『X物語 -バツモノガタリ-』展 チケット二次抽選"
     },
     {
-      "id": "xmonogatari-advance-sale-20261216",
-      "title": "〈物語〉シリーズ × 秘密結社holoX『X物語 -バツモノガタリ-』展 チケット先行発売（先着）",
       "audience": [
         "いろは",
         "こより"
       ],
-      "kind": "TICKET",
-      "start": "2026-12-11T19:00:00+09:00",
       "deadline": "2026-12-16T23:59:00+09:00",
       "generalSaleTicket": true,
-      "sourceUrl": "https://www.holoxmonogatari.com/"
+      "id": "xmonogatari-advance-sale-20261216",
+      "kind": "TICKET",
+      "sourceUrl": "https://www.holoxmonogatari.com/",
+      "start": "2026-12-11T19:00:00+09:00",
+      "title": "〈物語〉シリーズ × 秘密結社holoX『X物語 -バツモノガタリ-』展 チケット先行発売（先着）"
     },
     {
       "audience": [
@@ -259,6 +259,18 @@
     },
     {
       "audience": [
+        "いろは"
+      ],
+      "deadline": "2027-01-04T18:00:00+09:00",
+      "generalSaleTicket": false,
+      "id": "kazama-iroha-5th-anniversary-20270104",
+      "kind": "GOODS",
+      "sourceUrl": "https://shop.hololivepro.com/products/kazamairoha_anniversary_5th",
+      "start": "2026-11-30T21:00:00+09:00",
+      "title": "風真いろは 活動5周年記念グッズ"
+    },
+    {
+      "audience": [
         "全体"
       ],
       "deadline": "2027-01-05T23:00:00+09:00",
@@ -308,6 +320,18 @@
     },
     {
       "audience": [
+        "そら"
+      ],
+      "deadline": "2027-01-17T23:59:00+09:00",
+      "generalSaleTicket": false,
+      "id": "hololive-bokusai-no-yoi-fair-20270117",
+      "kind": "GOODS",
+      "sourceUrl": "https://www.animate-onlineshop.jp/contents/fair_event/detail.php?id=116723",
+      "start": "2026-12-19T00:00:00+09:00",
+      "title": "ホロライブ “墨彩の宵”フェア ～推すならば 願って魅せよう ホロライブ～（アニメイト）"
+    },
+    {
+      "audience": [
         "こより"
       ],
       "deadline": "2027-01-22T20:00:00+09:00",
@@ -343,16 +367,16 @@
       "title": "hololive RECORDS MUSIC STAGE 2027 配信チケット"
     },
     {
-      "id": "hololive-christmasvoice2026-20270329",
-      "title": "ホロライブ クリスマスボイス2026 ——銀華の余白を埋める、ふたりの体温。",
       "audience": [
         "全体"
       ],
-      "kind": "GOODS",
-      "start": "2026-12-03T18:00:00+09:00",
       "deadline": "2027-03-29T18:00:00+09:00",
       "generalSaleTicket": false,
-      "sourceUrl": "https://shop.hololivepro.com/products/hololive_christmasaudiostory_2026"
+      "id": "hololive-christmasvoice2026-20270329",
+      "kind": "GOODS",
+      "sourceUrl": "https://shop.hololivepro.com/products/hololive_christmasaudiostory_2026",
+      "start": "2026-12-03T18:00:00+09:00",
+      "title": "ホロライブ クリスマスボイス2026 ——銀華の余白を埋める、ふたりの体温。"
     },
     {
       "audience": [
@@ -368,5 +392,5 @@
     }
   ],
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T08:00:00+09:00"
+  "updatedAt": "2026-12-05T07:54:07+09:00"
 }
