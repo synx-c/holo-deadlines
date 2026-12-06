@@ -2,42 +2,6 @@
   "items": [
     {
       "audience": [
-        "こより"
-      ],
-      "deadline": "2026-12-06T23:00:00+09:00",
-      "generalSaleTicket": false,
-      "id": "gundam-hololive-acrylic-20261206",
-      "kind": "GOODS",
-      "sourceUrl": "https://www.inside-games.jp/article/2026/11/27/191627.html",
-      "start": "2026-11-27T12:00:00+09:00",
-      "title": "ガンダム×ホロライブプロダクション アクリルスタンド（プレミアムバンダイ）"
-    },
-    {
-      "audience": [
-        "全体"
-      ],
-      "deadline": "2026-12-06T23:59:00+09:00",
-      "generalSaleTicket": false,
-      "id": "hololive-best-song-vote-1st-20261206",
-      "kind": "APPLICATION",
-      "sourceUrl": "https://hololive.hololivepro.com/news/20261120-02-87/",
-      "start": "2026-11-21T00:00:00+09:00",
-      "title": "「決定！2026年ベストホロライブ楽曲」一次投票"
-    },
-    {
-      "audience": [
-        "全体"
-      ],
-      "deadline": "2026-12-06T23:59:00+09:00",
-      "generalSaleTicket": false,
-      "id": "sf6-hololive-sticker-campaign-20261206",
-      "kind": "APPLICATION",
-      "sourceUrl": "https://www.capcom.co.jp/amusement/streetfighter6-hololive-3/",
-      "start": "2026-11-28T00:00:00+09:00",
-      "title": "「ストリートファイター6×ホロライブ」第3弾 ステッカープレゼントキャンペーン"
-    },
-    {
-      "audience": [
         "全体"
       ],
       "deadline": "2026-12-07T18:00:00+09:00",
@@ -145,6 +109,18 @@
       "sourceUrl": "https://www.holoxmonogatari.com/",
       "start": "2026-12-11T19:00:00+09:00",
       "title": "〈物語〉シリーズ × 秘密結社holoX『X物語 -バツモノガタリ-』展 チケット先行発売（先着）"
+    },
+    {
+      "audience": [
+        "全体"
+      ],
+      "deadline": "2026-12-17T23:59:00+09:00",
+      "generalSaleTicket": false,
+      "id": "holoindie-3rd-steamkey-20261217",
+      "kind": "APPLICATION",
+      "sourceUrl": "https://prtimes.jp/main/html/rd/p/000000062.000180618.html",
+      "start": "2026-12-01T00:00:00+09:00",
+      "title": "「holo Indie」3周年 Steamキープレゼントキャンペーン"
     },
     {
       "audience": [
@@ -392,5 +368,5 @@
     }
   ],
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T07:54:07+09:00"
+  "updatedAt": "2026-12-07T07:49:14+09:00"
 }
