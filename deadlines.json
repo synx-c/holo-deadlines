@@ -4,30 +4,6 @@
       "audience": [
         "全体"
       ],
-      "deadline": "2026-12-07T18:00:00+09:00",
-      "generalSaleTicket": false,
-      "id": "hololive-records-musicstage-goods-20261207",
-      "kind": "GOODS",
-      "sourceUrl": "https://hololive-records.com/musicstage2027/",
-      "start": "2026-11-17T20:00:00+09:00",
-      "title": "hololive RECORDS MUSIC STAGE 2027 グッズ（先行発送商品）"
-    },
-    {
-      "audience": [
-        "全体"
-      ],
-      "deadline": "2026-12-07T23:59:00+09:00",
-      "generalSaleTicket": false,
-      "id": "hololive-records-musicstage-2nd-payment-20261207",
-      "kind": "PAYMENT",
-      "sourceUrl": "https://hololive-records.com/musicstage2027/",
-      "start": "2026-12-04T15:00:00+09:00",
-      "title": "hololive RECORDS MUSIC STAGE 2027 2次先行 当落確認・入金期間"
-    },
-    {
-      "audience": [
-        "全体"
-      ],
       "deadline": "2026-12-08T23:00:00+09:00",
       "generalSaleTicket": false,
       "id": "hololive-expo-8thfes-1st-payment-20261208",
@@ -368,5 +344,5 @@
     }
   ],
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T07:49:14+09:00"
+  "updatedAt": "2026-12-08T07:48:38+09:00"
 }
