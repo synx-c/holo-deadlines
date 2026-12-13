@@ -4,44 +4,6 @@
    "audience": [
     "全体"
    ],
-   "deadline": "2026-12-13T21:00:00+09:00",
-   "generalSaleTicket": false,
-   "id": "hololive-wachafes-streaming-20261213",
-   "kind": "TICKET",
-   "sourceUrl": "https://holo-wachafes.zaiko.io/ja/e/holo-gakuensai-2026",
-   "start": null,
-   "title": "「ホロライブわちゃわちゃ学園祭」配信チケット"
-  },
-  {
-   "audience": [
-    "こより"
-   ],
-   "deadline": "2026-12-13T23:00:00+09:00",
-   "generalSaleTicket": false,
-   "id": "gundam-hololive-kurusta-vol1-20261213",
-   "kind": "GOODS",
-   "sourceUrl": "https://news.infoseek.co.jp/article/animeanime_105010/",
-   "start": "2026-11-19T10:00:00+09:00",
-   "title": "ガンダム×ホロライブプロダクション くるスタ（回転アクリルスタンド）vol.1"
-  },
-  {
-   "audience": [
-    "AZKi",
-    "いろは",
-    "こより"
-   ],
-   "deadline": "2026-12-13T23:59:00+09:00",
-   "generalSaleTicket": false,
-   "id": "hololive-our-new-symphony-seoul-goods-20261213",
-   "kind": "GOODS",
-   "sourceUrl": "https://www.ohmakestore.com/goods/goods_view.php?goodsNo=1000000329&mtn=8%5E%7C%5E%EB%A9%94%EC%9D%B8_best_%EC%95%84%ED%81%AC%EB%A6%B4%2F%EB%B1%83%EC%A7%80%2F%ED%82%A4%EB%A7%81%5E%7C%5En",
-   "start": "2026-12-08T17:00:00+09:00",
-   "title": "hololive Concert “Our New Symphony” in Seoul 公式グッズ事前予約（SMG STORE・会場受取）"
-  },
-  {
-   "audience": [
-    "全体"
-   ],
    "deadline": "2026-12-14T18:00:00+09:00",
    "generalSaleTicket": false,
    "id": "hololive-whisper-november-calendar-20261214",
@@ -382,5 +344,5 @@
   }
  ],
  "schemaVersion": 1,
- "updatedAt": "2026-12-13T07:49:43+09:00"
+ "updatedAt": "2026-12-14T07:49:06+09:00"
 }
