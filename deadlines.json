@@ -4,30 +4,6 @@
    "audience": [
     "全体"
    ],
-   "deadline": "2026-12-14T18:00:00+09:00",
-   "generalSaleTicket": false,
-   "id": "hololive-whisper-november-calendar-20261214",
-   "kind": "GOODS",
-   "sourceUrl": "https://shop.hololivepro.com/products/hololive_secretspace_novembercalendar",
-   "start": "2026-10-09T18:00:00+09:00",
-   "title": "ホロライブ 日常ささやき『密室』11月カレンダーブロマイド"
-  },
-  {
-   "audience": [
-    "こより"
-   ],
-   "deadline": "2026-12-14T23:59:00+09:00",
-   "generalSaleTicket": false,
-   "id": "koyori-dreamspark-resale-20261214",
-   "kind": "TICKET",
-   "sourceUrl": "https://dream-spark.hololivepro.com/news/04/",
-   "start": "2026-12-09T12:00:00+09:00",
-   "title": "博衣こより1st Live “Dream Spark” 公式リセール受付"
-  },
-  {
-   "audience": [
-    "全体"
-   ],
    "deadline": "2026-12-15T23:59:00+09:00",
    "generalSaleTicket": false,
    "id": "hololive-records-musicstage-3rd-20261215",
@@ -344,5 +320,5 @@
   }
  ],
  "schemaVersion": 1,
- "updatedAt": "2026-12-14T07:49:06+09:00"
+ "updatedAt": "2026-12-15T07:50:25+09:00"
 }
