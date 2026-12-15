@@ -2,18 +2,6 @@
  "items": [
   {
    "audience": [
-    "全体"
-   ],
-   "deadline": "2026-12-15T23:59:00+09:00",
-   "generalSaleTicket": false,
-   "id": "hololive-records-musicstage-3rd-20261215",
-   "kind": "TICKET",
-   "sourceUrl": "https://hololive-records.com/musicstage2027/",
-   "start": "2026-12-09T12:00:00+09:00",
-   "title": "「hololive RECORDS MUSIC STAGE 2027」現地会場チケット 3次先行"
-  },
-  {
-   "audience": [
     "いろは",
     "こより"
    ],
@@ -163,18 +151,6 @@
   },
   {
    "audience": [
-    "こより"
-   ],
-   "deadline": "2027-01-04T18:00:00+09:00",
-   "generalSaleTicket": false,
-   "id": "koyori-5th-anniversary-20270104",
-   "kind": "GOODS",
-   "sourceUrl": "https://shop.hololivepro.com/products/hakuikoyori_anniversary_5th",
-   "start": "2026-11-28T21:05:00+09:00",
-   "title": "博衣こより 活動5周年記念グッズ"
-  },
-  {
-   "audience": [
     "いろは"
    ],
    "deadline": "2027-01-04T18:00:00+09:00",
@@ -184,6 +160,18 @@
    "sourceUrl": "https://shop.hololivepro.com/products/kazamairoha_anniversary_5th",
    "start": "2026-11-30T21:00:00+09:00",
    "title": "風真いろは 活動5周年記念グッズ"
+  },
+  {
+   "audience": [
+    "こより"
+   ],
+   "deadline": "2027-01-04T18:00:00+09:00",
+   "generalSaleTicket": false,
+   "id": "koyori-5th-anniversary-20270104",
+   "kind": "GOODS",
+   "sourceUrl": "https://shop.hololivepro.com/products/hakuikoyori_anniversary_5th",
+   "start": "2026-11-28T21:05:00+09:00",
+   "title": "博衣こより 活動5周年記念グッズ"
   },
   {
    "audience": [
@@ -208,6 +196,18 @@
    "sourceUrl": "https://hololive.hololivepro.com/news/20261124-01-423/",
    "start": "2026-12-19T10:00:00+09:00",
    "title": "「hololive Grand Reception ～感謝を込めた招待状～」大阪会場 入場券・グッズ引換券 一般販売"
+  },
+  {
+   "audience": [
+    "こより"
+   ],
+   "deadline": "2027-01-12T18:00:00+09:00",
+   "generalSaleTicket": false,
+   "id": "holodori-badge-sodapoplagoon-20270112",
+   "kind": "GOODS",
+   "sourceUrl": "https://shop.hololivepro.com/products/holodori_randombuttonbadge_sodapoplagoon",
+   "start": "2026-12-14T12:00:00+09:00",
+   "title": "ホロドリ 缶バッジ ソーダポップラグーンver."
   },
   {
    "audience": [
@@ -298,6 +298,18 @@
    "audience": [
     "全体"
    ],
+   "deadline": "2027-02-15T18:00:00+09:00",
+   "generalSaleTicket": false,
+   "id": "hololive-whisper-january-calendar-20270215",
+   "kind": "GOODS",
+   "sourceUrl": "https://shop.hololivepro.com/products/hololive_tipsyandneedingyou_januarycalendar",
+   "start": "2026-12-15T18:00:00+09:00",
+   "title": "ホロライブ 日常ささやき「酔っちゃった、甘えてもいい？」ボイス 1月カレンダーブロマイド"
+  },
+  {
+   "audience": [
+    "全体"
+   ],
    "deadline": "2027-03-29T18:00:00+09:00",
    "generalSaleTicket": false,
    "id": "hololive-christmasvoice2026-20270329",
@@ -320,5 +332,5 @@
   }
  ],
  "schemaVersion": 1,
- "updatedAt": "2026-12-15T07:50:25+09:00"
+ "updatedAt": "2026-12-16T07:55:42+09:00"
 }
