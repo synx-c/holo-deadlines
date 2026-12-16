@@ -2,32 +2,6 @@
  "items": [
   {
    "audience": [
-    "いろは",
-    "こより"
-   ],
-   "deadline": "2026-12-16T23:59:00+09:00",
-   "generalSaleTicket": false,
-   "id": "xmonogatari-2nd-lottery-20261216",
-   "kind": "TICKET",
-   "sourceUrl": "https://www.holoxmonogatari.com/",
-   "start": "2026-12-11T19:00:00+09:00",
-   "title": "〈物語〉シリーズ × 秘密結社holoX『X物語 -バツモノガタリ-』展 チケット二次抽選"
-  },
-  {
-   "audience": [
-    "いろは",
-    "こより"
-   ],
-   "deadline": "2026-12-16T23:59:00+09:00",
-   "generalSaleTicket": true,
-   "id": "xmonogatari-advance-sale-20261216",
-   "kind": "TICKET",
-   "sourceUrl": "https://www.holoxmonogatari.com/",
-   "start": "2026-12-11T19:00:00+09:00",
-   "title": "〈物語〉シリーズ × 秘密結社holoX『X物語 -バツモノガタリ-』展 チケット先行発売（先着）"
-  },
-  {
-   "audience": [
     "全体"
    ],
    "deadline": "2026-12-17T23:59:00+09:00",
@@ -332,5 +306,5 @@
   }
  ],
  "schemaVersion": 1,
- "updatedAt": "2026-12-16T07:55:42+09:00"
+ "updatedAt": "2026-12-17T07:49:43+09:00"
 }
