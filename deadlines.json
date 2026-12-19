@@ -165,11 +165,47 @@
    ],
    "deadline": "2027-01-12T18:00:00+09:00",
    "generalSaleTicket": false,
+   "id": "holodori-3layeredacrylicpanel-sodapoplagoon-20270112",
+   "kind": "GOODS",
+   "sourceUrl": "https://shop.hololivepro.com/products/holodori_3layeredacrylicpanel_sodapoplagoon",
+   "start": "2026-12-14T12:00:00+09:00",
+   "title": "ホロドリ 3層アクリルパネル ソーダポップラグーンver."
+  },
+  {
+   "audience": [
+    "こより"
+   ],
+   "deadline": "2027-01-12T18:00:00+09:00",
+   "generalSaleTicket": false,
+   "id": "holodori-acrylicdioramastand-sodapoplagoon-20270112",
+   "kind": "GOODS",
+   "sourceUrl": "https://shop.hololivepro.com/products/holodori_acrylicdioramastand_sodapoplagoon",
+   "start": "2026-12-14T12:00:00+09:00",
+   "title": "ホロドリ アクリルジオラマスタンド ソーダポップラグーンver."
+  },
+  {
+   "audience": [
+    "こより"
+   ],
+   "deadline": "2027-01-12T18:00:00+09:00",
+   "generalSaleTicket": false,
    "id": "holodori-badge-sodapoplagoon-20270112",
    "kind": "GOODS",
    "sourceUrl": "https://shop.hololivepro.com/products/holodori_randombuttonbadge_sodapoplagoon",
    "start": "2026-12-14T12:00:00+09:00",
    "title": "ホロドリ 缶バッジ ソーダポップラグーンver."
+  },
+  {
+   "audience": [
+    "こより"
+   ],
+   "deadline": "2027-01-12T18:00:00+09:00",
+   "generalSaleTicket": false,
+   "id": "holodori-miniholomem-acrylicstand-sodapoplagoon-20270112",
+   "kind": "GOODS",
+   "sourceUrl": "https://shop.hololivepro.com/products/holodori_miniholomem_acrylicstand_sodapoplagoon",
+   "start": "2026-12-14T12:00:00+09:00",
+   "title": "ホロドリ ミニホロメンアクリルスタンド ソーダポップラグーンver."
   },
   {
    "audience": [
@@ -294,5 +330,5 @@
   }
  ],
  "schemaVersion": 1,
- "updatedAt": "2026-12-18T08:07:06+09:00"
+ "updatedAt": "2026-12-20T07:56:20+09:00"
 }
