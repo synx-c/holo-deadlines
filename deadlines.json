@@ -2,18 +2,6 @@
  "items": [
   {
    "audience": [
-    "全体"
-   ],
-   "deadline": "2026-12-21T05:59:00+09:00",
-   "generalSaleTicket": false,
-   "id": "hololive-expo-8thfes-2nd-20261220",
-   "kind": "TICKET",
-   "sourceUrl": "https://hololive.hololivepro.com/en/news/20261120-02-26/",
-   "start": "2026-12-10T12:00:00+09:00",
-   "title": "hololive SUPER EXPO 2027 / hololive 8th fes. Brand-New Fanfare 2次先行（ローチケ・抽選）"
-  },
-  {
-   "audience": [
     "AZKi"
    ],
    "deadline": "2026-12-21T18:00:00+09:00",
@@ -330,5 +318,5 @@
   }
  ],
  "schemaVersion": 1,
- "updatedAt": "2026-12-20T07:56:20+09:00"
+ "updatedAt": "2026-12-21T07:50:10+09:00"
 }
