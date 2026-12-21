@@ -2,18 +2,6 @@
  "items": [
   {
    "audience": [
-    "AZKi"
-   ],
-   "deadline": "2026-12-21T18:00:00+09:00",
-   "generalSaleTicket": false,
-   "id": "azki-8th-anniversary-20261221",
-   "kind": "GOODS",
-   "sourceUrl": "https://shop.hololivepro.com/products/azki_anniversary_8th",
-   "start": "2026-11-15T20:15:00+09:00",
-   "title": "AZKi 活動8周年記念グッズ"
-  },
-  {
-   "audience": [
     "全体"
    ],
    "deadline": "2026-12-22T23:59:00+09:00",
@@ -134,6 +122,18 @@
    "sourceUrl": "https://hololive.hololivepro.com/en/news/20261120-02-26/",
    "start": "2026-12-25T15:00:00+09:00",
    "title": "hololive SUPER EXPO 2027 / hololive 8th fes. 2次先行 当落確認・入金期間"
+  },
+  {
+   "audience": [
+    "そら"
+   ],
+   "deadline": "2027-01-07T23:59:00+09:00",
+   "generalSaleTicket": false,
+   "id": "holodori-tokyo-station-ichibangai-20270107",
+   "kind": "APPLICATION",
+   "sourceUrl": "https://recommend.jr-central.co.jp/oshi-tabi/hololive-dreams2nd/",
+   "start": "2026-12-25T00:00:00+09:00",
+   "title": "JR東海×hololive Dreams 東京駅一番街コラボ ボイスラリー（ときのそら館内放送）"
   },
   {
    "audience": [
@@ -318,5 +318,5 @@
   }
  ],
  "schemaVersion": 1,
- "updatedAt": "2026-12-21T07:50:10+09:00"
+ "updatedAt": "2026-12-22T07:50:06+09:00"
 }
