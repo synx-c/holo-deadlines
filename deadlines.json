@@ -4,18 +4,6 @@
    "audience": [
     "全体"
    ],
-   "deadline": "2026-12-22T23:59:00+09:00",
-   "generalSaleTicket": false,
-   "id": "hololive-records-musicstage-3rd-payment-20261222",
-   "kind": "PAYMENT",
-   "sourceUrl": "https://hololive-records.com/musicstage2027/",
-   "start": "2026-12-19T15:00:00+09:00",
-   "title": "「hololive RECORDS MUSIC STAGE 2027」3次先行 当落確認・入金期間"
-  },
-  {
-   "audience": [
-    "全体"
-   ],
    "deadline": "2026-12-25T23:59:00+09:00",
    "generalSaleTicket": false,
    "id": "figgyz-hololive-collectorsbox-20261225",
@@ -270,6 +258,18 @@
   },
   {
    "audience": [
+    "こより"
+   ],
+   "deadline": "2027-01-25T18:00:00+09:00",
+   "generalSaleTicket": false,
+   "id": "koyori-dreamspark-merch-2nd-20270125",
+   "kind": "GOODS",
+   "sourceUrl": "https://dream-spark.hololivepro.com/merch-en/",
+   "start": "2026-12-22T21:30:00+09:00",
+   "title": "博衣こより1st Live “Dream Spark” ライブグッズ 2次販売"
+  },
+  {
+   "audience": [
     "全体"
    ],
    "deadline": "2027-02-10T20:00:00+09:00",
@@ -291,6 +291,18 @@
    "sourceUrl": "https://shop.hololivepro.com/products/hololive_tipsyandneedingyou_januarycalendar",
    "start": "2026-12-15T18:00:00+09:00",
    "title": "ホロライブ 日常ささやき「酔っちゃった、甘えてもいい？」ボイス 1月カレンダーブロマイド"
+  },
+  {
+   "audience": [
+    "こより"
+   ],
+   "deadline": "2027-03-07T23:59:00+09:00",
+   "generalSaleTicket": false,
+   "id": "koyori-dreamspark-miruhaco-20270307",
+   "kind": "TICKET",
+   "sourceUrl": "https://miruhaco.jp/archives/item2/828579/",
+   "start": "2026-12-22T20:30:00+09:00",
+   "title": "博衣こより1st Live “Dream Spark” みるハコ配信チケット販売"
   },
   {
    "audience": [
@@ -318,5 +330,5 @@
   }
  ],
  "schemaVersion": 1,
- "updatedAt": "2026-12-22T07:50:06+09:00"
+ "updatedAt": "2026-12-23T07:50:53+09:00"
 }
