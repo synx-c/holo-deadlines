@@ -15,6 +15,18 @@
   },
   {
    "audience": [
+    "そら"
+   ],
+   "deadline": "2026-12-28T23:59:00+09:00",
+   "generalSaleTicket": false,
+   "id": "tokino-sora-everyday-of-light-goods-20261228",
+   "kind": "GOODS",
+   "sourceUrl": "https://tokinosora-live.com/sorapa2026-pia-arena-mm/",
+   "start": "2026-11-16T21:00:00+09:00",
+   "title": "ときのそら 9th Anniversary Party「Everyday of Light」ライブグッズ事後受注販売"
+  },
+  {
+   "audience": [
     "そら",
     "いろは"
    ],
@@ -319,5 +331,5 @@
   }
  ],
  "schemaVersion": 1,
- "updatedAt": "2026-12-26T07:49:38+09:00"
+ "updatedAt": "2026-12-27T07:50:15+09:00"
 }
