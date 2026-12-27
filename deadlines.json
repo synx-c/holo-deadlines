@@ -2,19 +2,6 @@
  "items": [
   {
    "audience": [
-    "いろは",
-    "こより"
-   ],
-   "deadline": "2026-12-27T19:30:00+09:00",
-   "generalSaleTicket": true,
-   "id": "joypolis-holox-bakuon-generalsale-20261227",
-   "kind": "TICKET",
-   "sourceUrl": "https://tokyo-joypolis.com/event/hololive_jp2026/index.html",
-   "start": "2026-11-27T18:00:00+09:00",
-   "title": "ホロライブ×ジョイポリス SHINY PARTY 閉館後\"爆音\"貸切上映会 一般販売"
-  },
-  {
-   "audience": [
     "そら"
    ],
    "deadline": "2026-12-28T23:59:00+09:00",
@@ -122,6 +109,19 @@
    "sourceUrl": "https://hololive.hololivepro.com/news/20261124-01-423/",
    "start": "2026-12-19T10:00:00+09:00",
    "title": "「hololive Grand Reception ～感謝を込めた招待状～」大阪会場 入場券・グッズ引換券 一般販売"
+  },
+  {
+   "audience": [
+    "いろは",
+    "こより"
+   ],
+   "deadline": "2027-01-11T23:59:00+09:00",
+   "generalSaleTicket": false,
+   "id": "joypolis-holox-goods-online-20270111",
+   "kind": "GOODS",
+   "sourceUrl": "https://tokyo-joypolis.com/event/hololive_jp2026/index.html",
+   "start": "2026-12-28T12:00:00+09:00",
+   "title": "ホロライブ×ジョイポリス SHINY PARTY オリジナルグッズ オンライン販売（マルイノアニメONLINE SHOP）"
   },
   {
    "audience": [
@@ -234,15 +234,16 @@
   },
   {
    "audience": [
-    "こより"
+    "そら",
+    "AZKi"
    ],
    "deadline": "2027-01-25T18:00:00+09:00",
    "generalSaleTicket": false,
-   "id": "koyorinium-official-edition-20270125",
+   "id": "hololive-gen0-anniversary-parade-celestial-20270125",
    "kind": "GOODS",
-   "sourceUrl": "https://shop.hololivepro.com/products/hakuikoyori_koyorenium_productionlimited_hololiveofficialedition",
-   "start": "2026-12-03T12:00:00+09:00",
-   "title": "ゲーム「コヨリニウム」完全生産限定版 hololive Official Edition 予約受付"
+   "sourceUrl": "https://shop.hololivepro.com/products/hololivegen0_anniversary_2026",
+   "start": "2026-12-25T21:10:00+09:00",
+   "title": "hololive Generation 0 Anniversary Parade -Celestial-"
   },
   {
    "audience": [
@@ -258,16 +259,15 @@
   },
   {
    "audience": [
-    "そら",
-    "AZKi"
+    "こより"
    ],
    "deadline": "2027-01-25T18:00:00+09:00",
    "generalSaleTicket": false,
-   "id": "hololive-gen0-anniversary-parade-celestial-20270125",
+   "id": "koyorinium-official-edition-20270125",
    "kind": "GOODS",
-   "sourceUrl": "https://shop.hololivepro.com/products/hololivegen0_anniversary_2026",
-   "start": "2026-12-25T21:10:00+09:00",
-   "title": "hololive Generation 0 Anniversary Parade -Celestial-"
+   "sourceUrl": "https://shop.hololivepro.com/products/hakuikoyori_koyorenium_productionlimited_hololiveofficialedition",
+   "start": "2026-12-03T12:00:00+09:00",
+   "title": "ゲーム「コヨリニウム」完全生産限定版 hololive Official Edition 予約受付"
   },
   {
    "audience": [
@@ -331,5 +331,5 @@
   }
  ],
  "schemaVersion": 1,
- "updatedAt": "2026-12-27T07:50:15+09:00"
+ "updatedAt": "2026-12-28T07:49:46+09:00"
 }
