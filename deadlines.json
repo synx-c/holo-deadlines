@@ -2,18 +2,6 @@
  "items": [
   {
    "audience": [
-    "そら"
-   ],
-   "deadline": "2026-12-28T23:59:00+09:00",
-   "generalSaleTicket": false,
-   "id": "tokino-sora-everyday-of-light-goods-20261228",
-   "kind": "GOODS",
-   "sourceUrl": "https://tokinosora-live.com/sorapa2026-pia-arena-mm/",
-   "start": "2026-11-16T21:00:00+09:00",
-   "title": "ときのそら 9th Anniversary Party「Everyday of Light」ライブグッズ事後受注販売"
-  },
-  {
-   "audience": [
     "そら",
     "いろは"
    ],
@@ -73,6 +61,19 @@
    "sourceUrl": "https://shop.hololivepro.com/products/hakuikoyori_anniversary_5th",
    "start": "2026-11-28T21:05:00+09:00",
    "title": "博衣こより 活動5周年記念グッズ"
+  },
+  {
+   "audience": [
+    "いろは",
+    "こより"
+   ],
+   "deadline": "2027-01-04T23:59:00+09:00",
+   "generalSaleTicket": false,
+   "id": "kotobukiya-holox-anniversary-parade-celestial-fair-20270104",
+   "kind": "GOODS",
+   "sourceUrl": "https://www.kotobukiya.co.jp/campaign/detail/1434/",
+   "start": "2026-12-10T00:00:00+09:00",
+   "title": "コトブキヤ ホロライブショップ『Secret Society holoX Anniversary Parade -Celestial- フェア』"
   },
   {
    "audience": [
@@ -331,5 +332,5 @@
   }
  ],
  "schemaVersion": 1,
- "updatedAt": "2026-12-28T07:49:46+09:00"
+ "updatedAt": "2026-12-29T07:51:20+09:00"
 }
