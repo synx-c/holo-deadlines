@@ -235,6 +235,18 @@
   },
   {
    "audience": [
+    "AZKi"
+   ],
+   "deadline": "2027-01-24T23:59:00+09:00",
+   "generalSaleTicket": false,
+   "id": "tokyu-hololive-digital-voice-rally-20270124",
+   "kind": "APPLICATION",
+   "sourceUrl": "https://www.chugai-contents.jp/blog/event/tokyurailways_hololive/",
+   "start": "2027-01-04T00:00:00+09:00",
+   "title": "東急線×ホロライブ デジタルボイスラリー（AZKi参加）"
+  },
+  {
+   "audience": [
     "そら",
     "AZKi"
    ],
@@ -332,5 +344,5 @@
   }
  ],
  "schemaVersion": 1,
- "updatedAt": "2026-12-29T07:51:20+09:00"
+ "updatedAt": "2026-12-30T07:50:42+09:00"
 }
