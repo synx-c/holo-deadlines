@@ -2,19 +2,6 @@
  "items": [
   {
    "audience": [
-    "そら",
-    "いろは"
-   ],
-   "deadline": "2026-12-31T23:59:00+09:00",
-   "generalSaleTicket": false,
-   "id": "qtta-hololive-campaign-20261231",
-   "kind": "APPLICATION",
-   "sourceUrl": "https://www.maruchan.co.jp/news_topics/entry/2026/09/1000_1.html",
-   "start": "2026-10-01T00:00:00+09:00",
-   "title": "MARUCHAN QTTA × ホロライブ コラボグッズ抽選応募締切"
-  },
-  {
-   "audience": [
     "全体"
    ],
    "deadline": "2027-01-04T18:00:00+09:00",
@@ -344,5 +331,5 @@
   }
  ],
  "schemaVersion": 1,
- "updatedAt": "2026-12-30T07:50:42+09:00"
+ "updatedAt": "2027-01-01T07:48:53+09:00"
 }
